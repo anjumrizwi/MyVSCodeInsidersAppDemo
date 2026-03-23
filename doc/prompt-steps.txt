@@ -1,0 +1,34 @@
+OPen The Visual Studion Code Insider for free
+Prompt: 
+
+Step-1
+please generate a mood based recipe reccomendation app. I want the user to select their mood and then get a recipe based on that mood shown to them. They should be able to request a new recipe if they dont like that one.
+
+I want to make this as simple as possible. Pleas use express for the backend, sqlite for storing the recipes and javascript, html and css with tailwind for the frontend.
+
+Step-2
+
+okay, great, can you add some new recipes please, make them more unique
+
+Step-3
+Add @copyright-contoso.com at footer 
+
+Step-3
+add FSSAI certified logo on footer and also include Halal certified logo
+
+step-4:
+Additionally, implement a basic admin panel with the following features:
+
+A simple login page (username and password based authentication)
+After login, the admin should be able to:
+View all recipe/dish items
+Update the preparation/cooking time for each dish
+
+Keep the admin functionality lightweight and minimal, without complex authentication mechanisms (no JWT or OAuth required).
+
+step-5:
+Provide an option for the admin to change their password. store the username & password in json file 
+
+step-6:
+
+add atleast five user

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mood Bites Admin</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-zinc-50 to-sky-50 text-slate-800">
+  <main class="max-w-5xl mx-auto p-4 md:p-8">
+    <header class="mb-6">
+      <h1 class="text-3xl md:text-4xl font-black tracking-tight">Mood Bites Admin</h1>
+      <p class="text-sm text-slate-500 mt-1">Login, view all dishes, and edit preparation/cooking time.</p>
+    </header>
+
+    <section id="login-section" class="max-w-md bg-white border border-slate-200 rounded-2xl shadow-sm p-5">
+      <h2 class="text-lg font-bold mb-4">Admin Login</h2>
+      <form id="login-form" class="space-y-3">
+        <div>
+          <label for="username" class="block text-sm font-medium mb-1">Username</label>
+          <input id="username" name="username" type="text" required class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-300" />
+        </div>
+        <div>
+          <label for="password" class="block text-sm font-medium mb-1">Password</label>
+          <input id="password" name="password" type="password" required class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-300" />
+        </div>
+        <button type="submit" class="w-full rounded-lg bg-sky-600 text-white font-semibold py-2.5 hover:bg-sky-700 transition-colors">Sign In</button>
+      </form>
+      <p id="login-error" class="mt-3 text-sm text-red-600 hidden"></p>
+      <p class="mt-3 text-xs text-slate-400">Sample users: admin, manager, editor1, editor2, support</p>
+    </section>
+
+    <section id="admin-section" class="hidden">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xl font-bold">All Recipes</h2>
+        <button id="logout-btn" class="rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium hover:bg-slate-100 transition-colors">Logout</button>
+      </div>
+
+      <div class="mb-4 bg-white border border-slate-200 rounded-2xl shadow-sm p-4">
+        <h3 class="text-base font-bold mb-3">Change Password</h3>
+        <form id="change-password-form" class="grid gap-3 md:grid-cols-4 md:items-end">
+          <div>
+            <label for="current-password" class="block text-xs font-medium mb-1">Current Password</label>
+            <input id="current-password" type="password" required class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-300" />
+          </div>
+          <div>
+            <label for="new-password" class="block text-xs font-medium mb-1">New Password</label>
+            <input id="new-password" type="password" required minlength="6" class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-300" />
+          </div>
+          <div>
+            <label for="confirm-password" class="block text-xs font-medium mb-1">Confirm Password</label>
+            <input id="confirm-password" type="password" required minlength="6" class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-300" />
+          </div>
+          <button id="change-password-btn" type="submit" class="rounded-lg bg-sky-600 text-white font-semibold py-2.5 hover:bg-sky-700 transition-colors">Update Password</button>
+        </form>
+        <p id="password-status" class="mt-2 text-sm text-slate-600"></p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="min-w-full text-sm">
+            <thead class="bg-slate-50 border-b border-slate-200">
+              <tr>
+                <th class="text-left px-4 py-3 font-semibold">Mood</th>
+                <th class="text-left px-4 py-3 font-semibold">Dish</th>
+                <th class="text-left px-4 py-3 font-semibold">Time</th>
+                <th class="text-left px-4 py-3 font-semibold">Action</th>
+              </tr>
+            </thead>
+            <tbody id="recipes-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="mt-4 flex items-center justify-between">
+        <div class="text-sm text-slate-600">
+          <span id="pagination-info"></span>
+        </div>
+        <div id="pagination-controls" class="flex gap-1 items-center"></div>
+      </div>
+
+      <p id="admin-status" class="mt-3 text-sm text-slate-600"></p>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

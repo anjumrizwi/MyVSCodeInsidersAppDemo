@@ -1,0 +1,15 @@
+{
+  "name": "mood-recipe-app",
+  "version": "1.0.0",
+  "description": "Mood-based recipe recommendation app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "msnodesqlv8": "^5.1.5",
+    "mssql": "^12.2.1"
+  }
+}
